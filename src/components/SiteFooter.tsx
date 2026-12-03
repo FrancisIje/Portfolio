@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Github, Linkedin, Mail, Check } from 'lucide-react';
 
-const EMAIL = 'ijenebefrancis@gmail.com';
+const EMAIL = 'hello@francisije.dev';
 
 // Footer shared by every page: credit on the left, a copy-email pill in the
 // middle, and the social links on the right.

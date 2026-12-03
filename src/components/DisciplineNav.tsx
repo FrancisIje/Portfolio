@@ -99,7 +99,7 @@ export function SiteHeader({ slug }: { slug?: string }) {
              aria-label="LinkedIn" className="text-ink/50 hover:text-ink transition-colors">
             <Linkedin className="w-[18px] h-[18px]" />
           </a>
-          <a href="mailto:ijenebefrancis@gmail.com"
+          <a href="mailto:hello@francisije.dev"
              aria-label="Email" className="text-ink/50 hover:text-ink transition-colors">
             <Mail className="w-[18px] h-[18px]" />
           </a>

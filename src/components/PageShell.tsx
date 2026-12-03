@@ -92,7 +92,7 @@ export default function PageShell({ slug, eyebrow, title, intro, tags = [], chil
                 stagger={8}
               />
             </p>
-            <a href="mailto:ijenebefrancis@gmail.com"
+            <a href="mailto:hello@francisije.dev"
                className="stagger-item inline-flex items-center gap-3 px-8 py-4 bg-ink text-paper font-medium rounded-full hover:bg-ink/85 transition-all text-base group">
               <AnimatedText text="Get in Touch" stagger={26} />
               <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all" />
