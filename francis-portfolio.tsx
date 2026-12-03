@@ -63,7 +63,7 @@ const machineReadable = {
   disciplines: disciplines.map((d) => d.title),
   shipped: projects.filter((p) => p.isLive).map((p) => p.title),
   stack: ['Flutter', 'React Native', 'React', 'TypeScript', 'Node.js', 'WebRTC', 'GLSL'],
-  contact: 'ijenebefrancis@gmail.com',
+  contact: 'hello@francisije.dev',
   github: 'https://github.com/FrancisIje',
 };
 
